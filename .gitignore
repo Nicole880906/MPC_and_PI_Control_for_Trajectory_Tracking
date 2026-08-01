@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Cached PI policies / values (regenerate with compute_policy)
+# output/
+# *.npy
+
+# Matplotlib / local caches
+.mplconfig/
+.matplotlib/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
